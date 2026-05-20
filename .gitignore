@@ -1,0 +1,27 @@
+# ── Dependencies ──────────────────────────────
+node_modules/
+
+# ── Environment / secrets ─────────────────────
+# Never commit credentials or API tokens
+.env
+.env.*
+!.env.example
+
+# ── Uploaded files ────────────────────────────
+# Temp files created during file send operations
+server/uploads/
+
+# ── Logs ──────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── OS / editor noise ─────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Build output (if added later) ─────────────
+dist/
+build/
